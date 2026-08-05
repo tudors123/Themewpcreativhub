@@ -1,0 +1,6 @@
+/vendor/
+*.zip
+*.rar
+.DS_Store
+.idea/
+.vscode/
